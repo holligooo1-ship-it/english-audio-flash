@@ -528,6 +528,54 @@
       "audio": "audios/watch-it.mp3",
       "note": "Lit: Míralo. Uso: Es una advertencia para que alguien tenga cuidado con lo que hace o dice (a veces dicho con enojo).",
       "tags": ["expresiones"]
+    },
+        {
+      "id": 67,
+      "en": "Dinner is served",
+      "es": "La cena está servida, es hora de cenar",
+      "audio": "audios/dinner-is-served.mp3",
+      "note": "",
+      "tags": ["frases"]
+    },
+    {
+      "id": 68,
+      "en": "Don't mind me",
+      "es": "No me hagas caso",
+      "audio": "audios/dont-mind-me.mp3",
+      "note": "",
+      "tags": ["frases"]
+    },
+    {
+      "id": 69,
+      "en": "Hand it over",
+      "es": "Dámelo",
+      "audio": "audios/hand-it-over.mp3",
+      "note": "",
+      "tags": ["expresiones"]
+    },
+    {
+      "id": 70,
+      "en": "Give 'em hell",
+      "es": "Acaba con ellos",
+      "audio": "audios/give-em-hell.mp3",
+      "note": "Lit: Dales el infierno. Uso: Se dice para animar a alguien a que dé lo mejor de sí o a ganar con fuerza.",
+      "tags": ["coloquial"]
+    },
+    {
+      "id": 71,
+      "en": "As you wish",
+      "es": "Como desees, como quieras",
+      "audio": "audios/as-you-wish.mp3",
+      "note": "",
+      "tags": ["respuestas"]
+    },
+    {
+      "id": 72,
+      "en": "Cheer up",
+      "es": "¡Ánimo!",
+      "audio": "audios/cheer-up.mp3",
+      "note": "Se usa para animar a alguien que está triste o desanimado.",
+      "tags": ["emociones"]
     }
   ]
 }
