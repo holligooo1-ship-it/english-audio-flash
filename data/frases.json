@@ -576,6 +576,54 @@
       "audio": "audios/cheer-up.mp3",
       "note": "Se usa para animar a alguien que está triste o desanimado.",
       "tags": ["emociones"]
+    },
+        {
+      "id": 73,
+      "en": "I see what you mean.",
+      "es": "Veo lo que quieres decir.",
+      "audio": "audios/i-see-what-you-mean.mp3",
+      "note": "Se usa para mostrar comprensión y acuerdo con lo que alguien explica.",
+      "tags": ["frases"]
+    },
+    {
+      "id": 74,
+      "en": "What a shame.",
+      "es": "Qué lástima.",
+      "audio": "audios/what-a-shame.mp3",
+      "note": "Expresión para lamentar una mala noticia o situación.",
+      "tags": ["expresiones"]
+    },
+    {
+      "id": 75,
+      "en": "I'm beat.",
+      "es": "Estoy exhausto.",
+      "audio": "audios/im-beat.mp3",
+      "note": "Lit: Estoy golpeado. Uso: Estoy agotado, muy cansado (informal).",
+      "tags": ["coloquial"]
+    },
+    {
+      "id": 76,
+      "en": "No worries.",
+      "es": "No hay problema.",
+      "audio": "audios/no-worries.mp3",
+      "note": "Respuesta informal para decir \"está bien\" o \"no pasa nada\".",
+      "tags": ["respuestas"]
+    },
+    {
+      "id": 77,
+      "en": "Of course.",
+      "es": "Por supuesto.",
+      "audio": "audios/of-course.mp3",
+      "note": "Respuesta afirmativa y cortés, más enfática que \"sure\".",
+      "tags": ["respuestas"]
+    },
+    {
+      "id": 78,
+      "en": "Sounds great.",
+      "es": "Suena genial.",
+      "audio": "audios/sounds-great.mp3",
+      "note": "Se usa para aceptar una propuesta o plan con entusiasmo.",
+      "tags": ["frases"]
     }
   ]
 }
